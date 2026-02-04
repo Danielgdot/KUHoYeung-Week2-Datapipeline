@@ -1,0 +1,64 @@
+============================================================
+DATA QUALITY REPORT
+============================================================
+
+SUMMARY
+----------------------------------------
+Total Records Processed: 35
+Valid Records:           26
+Invalid Records:         9
+Validity Rate:           74.3%
+
+FIELD COMPLETENESS
+----------------------------------------
+content              [████████████████████] 100.0% (35)
+title                [████████████████████] 100.0% (35)
+id                   [████████████████████] 100.0% (35)
+url                  [████████████████████] 100.0% (35)
+publish_date         [███████████████████░]  97.1% (34)
+category             [███████████████████░]  97.1% (34)
+author               [███████████████████░]  97.1% (34)
+tags                 [░░░░░░░░░░░░░░░░░░░░]   2.9% (1)
+
+COMMON VALIDATION FAILURES
+----------------------------------------
+invalid_url                       5 ( 14.3%)
+content_too_short                 2 (  5.7%)
+duplicate_url                     2 (  5.7%)
+missing_required_field            1 (  2.9%)
+
+INVALID RECORDS DETAIL
+----------------------------------------
+Total Invalid: 9
+
+Record ID: 3
+  - Required field 'title' is empty
+  - Content length (35 chars) is below minimum (50 chars)
+
+Record ID: 4
+  - URL must start with http:// or https://
+
+Record ID: 12
+  - Content length (5 chars) is below minimum (50 chars)
+
+Record ID: 18
+  - Invalid port number in URL: 99999
+
+Record ID: 22
+  - URL contains spaces
+
+Record ID: 23
+  - URL must start with http:// or https://
+
+Record ID: 25
+  - Duplicate URL: already seen in another record
+
+Record ID: 26
+  - Duplicate URL: already seen in another record
+
+Record ID: 34
+  - Invalid port number in URL: 70000
+
+============================================================
+END OF REPORT
+============================================================

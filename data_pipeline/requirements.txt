@@ -1,0 +1,20 @@
+# Data Cleaning and Validation Pipeline
+# No external dependencies required - uses Python standard library only
+#
+# Standard library modules used:
+# - json (data serialization)
+# - re (regular expressions)
+# - html (HTML entity decoding)
+# - html.parser (HTML tag stripping)
+# - datetime (date parsing)
+# - dataclasses (structured results)
+# - collections (defaultdict)
+# - argparse (CLI)
+# - typing (type hints)
+# - unicodedata (Unicode normalization)
+#
+# To run:
+# python pipeline.py
+#
+# Optional: For enhanced date handling, install python-dateutil:
+# pip install python-dateutil

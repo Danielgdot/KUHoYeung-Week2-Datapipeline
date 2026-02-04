@@ -1,0 +1,384 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to Machine Learning",
+    "content": "Machine learning is a subset of artificial intelligence that enables systems to learn from data. It involves algorithms that can identify patterns and make decisions with minimal human intervention.",
+    "url": "https://example.com/articles/intro-to-ml",
+    "author": "John Smith",
+    "publish_date": "2024-03-15",
+    "category": "Technology",
+    "is_valid": true
+  },
+  {
+    "id": 2,
+    "title": "The Future of AI in Healthcare",
+    "content": "Artificial intelligence is revolutionizing healthcare by enabling faster diagnoses and personalized treatment plans. Machine learning algorithms can analyze medical images, predict patient outcomes, and assist doctors in making more accurate diagnoses.",
+    "url": "https://example.com/articles/ai-healthcare",
+    "author": "Dr. Jane Doe",
+    "publish_date": "2024-04-20",
+    "category": "Healthcare",
+    "is_valid": true
+  },
+  {
+    "id": 3,
+    "title": "",
+    "content": "This is a very short content piece.",
+    "url": "https://example.com/articles/short",
+    "author": "Bob Wilson",
+    "publish_date": "2024-05-10",
+    "category": "General",
+    "is_valid": false,
+    "validation_errors": [
+      "Required field 'title' is empty",
+      "Content length (35 chars) is below minimum (50 chars)"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Understanding Neural Networks",
+    "content": "Neural networks are computing systems inspired by biological neural networks. They consist of interconnected nodes that work together to process complex information. These systems can learn to perform tasks by considering examples.",
+    "url": "invalid-url",
+    "author": "Alice Brown",
+    "publish_date": "2024-03-25",
+    "category": "Technology",
+    "is_valid": false,
+    "validation_errors": [
+      "URL must start with http:// or https://"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Data Science Best Practices",
+    "content": "Data science combines domain expertise, programming skills, and knowledge of mathematics and statistics to extract insights from data. It involves data collection, cleaning, analysis, and visualization.",
+    "url": "https://example.com/articles/data-science",
+    "author": null,
+    "publish_date": "2024-06-01",
+    "category": "Data Science",
+    "is_valid": true
+  },
+  {
+    "id": 6,
+    "title": "Web Scraping Techniques",
+    "content": "Web scraping is the process of automatically extracting data from websites using bots or web crawlers. This technique is commonly used for data mining, price monitoring, and competitive analysis.",
+    "url": "https://example.com/articles/web-scraping",
+    "author": "Charlie Davis",
+    "publish_date": null,
+    "category": "Technology",
+    "is_valid": true
+  },
+  {
+    "id": 7,
+    "title": "Python for Data Analysis",
+    "content": "Python is widely used for data analysis due to its powerful libraries like Pandas, NumPy, and Matplotlib. These tools enable efficient data manipulation, statistical analysis, and visualization.",
+    "url": "https://example.com/articles/python-data",
+    "author": "Eve Foster",
+    "publish_date": "2024-07-15",
+    "category": "",
+    "is_valid": true
+  },
+  {
+    "id": 8,
+    "title": "Big Data Analytics Overview",
+    "content": "Big data analytics involves examining large and varied data sets to uncover hidden patterns, correlations, market trends, and other insights that help organizations make informed business decisions.",
+    "url": "https://example.com/articles/big-data",
+    "author": "Frank Green",
+    "publish_date": "2024-08-20",
+    "category": "Analytics",
+    "is_valid": true
+  },
+  {
+    "id": 9,
+    "title": "Missing Fields Record",
+    "content": "This record has some fields missing to test validation. It still has all the required fields though, so it should be valid.",
+    "url": "https://example.com/articles/missing-fields",
+    "author": "Grace Hill",
+    "publish_date": "2024-09-10",
+    "is_valid": true
+  },
+  {
+    "id": 10,
+    "title": "Special Characters Test",
+    "content": "Testing special chars: & \"quotes\" © 2024 - dashes and... ellipses. Also testing tabs and newlines\nhere.",
+    "url": "https://example.com/articles/special-chars",
+    "author": "Henry Irwin",
+    "publish_date": "2024-10-05",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 11,
+    "title": "Content with HTML Entities",
+    "content": "HTML entities like <div> & should be properly decoded. This ensures that special characters are rendered correctly in the final output.",
+    "url": "https://example.com/articles/html-entities",
+    "author": "Ivy Johnson",
+    "publish_date": "2024-11-01",
+    "category": "Web Dev",
+    "is_valid": true
+  },
+  {
+    "id": 12,
+    "title": "Very Short",
+    "content": "Short",
+    "url": "https://example.com/articles/very-short",
+    "author": "Jack King",
+    "publish_date": "2024-12-01",
+    "category": "Testing",
+    "is_valid": false,
+    "validation_errors": [
+      "Content length (5 chars) is below minimum (50 chars)"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Valid Record",
+    "content": "This is a perfectly valid record with all fields properly formatted. It has sufficient content length and proper data types for validation purposes.",
+    "url": "https://valid-example.org/article/123",
+    "author": "Valid Author",
+    "publish_date": "2024-01-15",
+    "category": "Valid",
+    "is_valid": true
+  },
+  {
+    "id": 14,
+    "title": "Unicode Test: 日本語とEnglish and 你好世界 🎉",
+    "content": "Testing unicode support: Chinese characters 你好世界, Japanese 日本語, Korean 한국어, and emojis 🎉⭐🔥. This tests proper Unicode normalization and display.",
+    "url": "https://example.com/articles/unicode-test",
+    "author": "多元文化",
+    "publish_date": "2024-02-28",
+    "category": "International",
+    "is_valid": true
+  },
+  {
+    "id": 15,
+    "title": "Multiple Whitespace Test",
+    "content": "This content has multiple spaces and tabs and\nnewlines\nto test whitespace normalization. It should be properly cleaned.",
+    "url": "https://example.com/articles/whitespace-test",
+    "author": "Space Tester",
+    "publish_date": "2024-03-30",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 16,
+    "title": "URL with Query Parameters",
+    "content": "This article has a URL with query parameters and fragments to test proper URL validation handling of complex URL structures.",
+    "url": "https://example.com/articles/search?term=machine+learning=2#section-3",
+    "author": "Query Tester",
+    "publish_date": "2024-04-15",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 17,
+    "title": "IPv4 URL Test",
+    "content": "This record tests URL validation with an IPv4 address instead of a domain name.",
+    "url": "http://192.168.1.1:8080/articles/test",
+    "author": "IP Tester",
+    "publish_date": "2024-04-16",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 18,
+    "title": "URL with Invalid Port",
+    "content": "This record has a URL with an invalid port number to test port validation.",
+    "url": "https://example.com:99999/articles/test",
+    "author": "Port Tester",
+    "publish_date": "2024-04-17",
+    "category": "Testing",
+    "is_valid": false,
+    "validation_errors": [
+      "Invalid port number in URL: 99999"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "European Date Format",
+    "content": "This record uses European date format (DD/MM/YYYY) which should be correctly parsed and converted to ISO format.",
+    "url": "https://example.com/articles/european-date",
+    "author": "Date Tester",
+    "publish_date": "2024-04-25",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 20,
+    "title": "Ordinal Date Format",
+    "content": "This record uses ordinal date format (25th April 2024) to test date parsing of ordinal suffixes.",
+    "url": "https://example.com/articles/ordinal-date",
+    "author": "Ordinal Tester",
+    "publish_date": "2024-04-25",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 21,
+    "title": "Compact Date Format",
+    "content": "This record uses compact date format (YYYYMMDD) to test parsing of dates without separators.",
+    "url": "https://example.com/articles/compact-date",
+    "author": "Compact Tester",
+    "publish_date": "2024-04-26",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 22,
+    "title": "URL with Spaces in It",
+    "content": "This record has a URL with spaces which should be flagged as invalid during validation.",
+    "url": "https://example.com/articles/bad url with spaces",
+    "author": "Space URL Tester",
+    "publish_date": "2024-04-27",
+    "category": "Testing",
+    "is_valid": false,
+    "validation_errors": [
+      "URL contains spaces"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Missing URL Protocol",
+    "content": "This record has a URL without the http:// or https:// protocol prefix which should be flagged.",
+    "url": "example.com/articles/no-protocol",
+    "author": "Protocol Tester",
+    "publish_date": "2024-04-28",
+    "category": "Testing",
+    "is_valid": false,
+    "validation_errors": [
+      "URL must start with http:// or https://"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Very Long Title for Testing Maximum Length Validation",
+    "content": "This record has a very long title that might exceed maximum length limits. The title is intentionally long to test validation constraints and ensure proper handling of edge cases in title length checking.",
+    "url": "https://example.com/articles/long-title",
+    "author": "Long Title Tester",
+    "publish_date": "2024-04-29",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 25,
+    "title": "Duplicate URL Test",
+    "content": "This record has the same URL as record 1 to test duplicate detection. It should be flagged as potentially duplicate data.",
+    "url": "https://example.com/articles/intro-to-ml",
+    "author": "Duplicate Tester",
+    "publish_date": "2024-04-30",
+    "category": "Testing",
+    "is_valid": false,
+    "validation_errors": [
+      "Duplicate URL: already seen in another record"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Duplicate URL Record 2",
+    "content": "This is another record with a duplicate URL to test duplicate detection across multiple records. It should be flagged for having the same URL as records 1 and 25.",
+    "url": "https://example.com/articles/intro-to-ml",
+    "author": "Duplicate Tester 2",
+    "publish_date": "2024-05-01",
+    "category": "Testing",
+    "is_valid": false,
+    "validation_errors": [
+      "Duplicate URL: already seen in another record"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "International Date Format",
+    "content": "Testing date parsing with various international formats including Japanese era dates and other regional formats.",
+    "url": "https://example.com/articles/intl-date",
+    "author": "Intl Tester",
+    "publish_date": "2024-05-02",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 28,
+    "title": "Smart Quotes Test",
+    "content": "Testing smart quotes and special typographic characters: 'smart' quotes, \"double\" quotes, em-dash, ellipsis... and special symbols like bullet*middle dot·.",
+    "url": "https://example.com/articles/smart-quotes",
+    "author": "Smart Quote Tester",
+    "publish_date": "2024-05-03",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 29,
+    "title": "Mixed Content HTML and Text",
+    "content": "This is a div with bold text and italic. Here's a numeric entity and & an ampersand.Paragraph text after the div.",
+    "url": "https://example.com/articles/mixed-content",
+    "author": "Mixed Content Tester",
+    "publish_date": "2024-05-04",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 30,
+    "title": "XSS Attempt",
+    "content": "Testing XSS prevention: and and . These should be stripped out.",
+    "url": "https://example.com/articles/xss-test",
+    "author": "XSS Tester",
+    "publish_date": "2024-05-05",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 31,
+    "title": "URL with IPv6 Address",
+    "content": "Testing URL validation with IPv6 address format. This should be a valid URL if properly formatted.",
+    "url": "https://[2001:db8::1]:8080/articles/test",
+    "author": "IPv6 Tester",
+    "publish_date": "2024-05-06",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 32,
+    "title": "Title with Only Numbers",
+    "content": "This record has a title that contains only numbers which might be a valid edge case. The title is '12345' which is technically valid but unusual.",
+    "url": "https://example.com/articles/numeric-title",
+    "author": "Numeric Tester",
+    "publish_date": "2024-05-07",
+    "category": "Testing",
+    "is_valid": true
+  },
+  {
+    "id": 33,
+    "title": "Valid Record with All Fields",
+    "content": "This is a completely valid record with all required fields properly filled and all optional fields present. It should pass all validation checks without any errors.",
+    "url": "https://valid-example.org/complete-record",
+    "author": "Complete Author",
+    "publish_date": "2024-05-08",
+    "category": "Valid",
+    "tags": [
+      "complete",
+      "valid",
+      "full"
+    ],
+    "is_valid": true
+  },
+  {
+    "id": 34,
+    "title": "Almost Valid Record",
+    "content": "This record is almost valid but has an invalid port number in the URL. Port 70000 is out of valid range.",
+    "url": "https://example.com:70000/articles/almost-valid",
+    "author": "Almost Valid Tester",
+    "publish_date": "2024-05-09",
+    "category": "Testing",
+    "is_valid": false,
+    "validation_errors": [
+      "Invalid port number in URL: 70000"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Today Keyword",
+    "content": "Testing 'today' keyword in date field. This should be converted to the current date.",
+    "url": "https://example.com/articles/today-keyword",
+    "author": "Keyword Tester",
+    "publish_date": "2026-02-04",
+    "category": "Testing",
+    "is_valid": true
+  }
+]
